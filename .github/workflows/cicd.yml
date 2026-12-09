@@ -16,13 +16,13 @@ jobs:
       - name: Build using Docker
         run: echo "Docker build - Building the docker image"
   test:
-    needs: build
+    needs: [build]
     runs-on: ubuntu-latest
     steps:
       - name: Running the test cases
         run: echo "Testing the code"
   deploy:
-    needs: test
+    needs: [build,test]
     runs-on: ubuntu-latest
     steps:
       - name: Deploying the Application
