@@ -17,7 +17,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: Testing the Code
+      - name: Running the test cases
         run: echo "Testing the code"
   deploy:
     runs-on: ubuntu-latest
